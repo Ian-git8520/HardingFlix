@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - HardingFlix</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="dashboard">
+  <header class="topbar">
+    <a class="brand" href="/app.html">HardingFlix</a>
+    <div class="nav-actions">
+      <a class="btn alt" href="/checkout.html">Upgrade Plan</a>
+      <button class="btn ghost" id="logoutBtn">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel fade-in">
+      <h2 id="welcome">Welcome</h2>
+      <p id="planInfo">Plan: Free</p>
+      <div class="plan-strip" style="margin-top: 12px;">
+        <input id="searchInput" class="input" type="text" placeholder="Search millions of movies..." style="max-width: 360px;" />
+        <select id="genreSelect" class="input" style="max-width: 280px;"></select>
+        <button class="btn ghost" id="filterBtn">Apply</button>
+      </div>
+    </section>
+
+    <section class="fade-in delay-1" style="margin-top: 20px;">
+      <h2>Your Movie Selection</h2>
+      <div id="movieGrid" class="grid"></div>
+      <div style="margin-top: 16px; text-align: center;">
+        <button class="btn primary" id="loadMoreBtn">Load More</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

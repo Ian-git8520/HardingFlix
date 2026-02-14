@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout - HardingFlix</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body data-page="checkout">
+  <header class="topbar">
+    <a class="brand" href="/app.html">HardingFlix</a>
+    <div class="nav-actions">
+      <a class="btn ghost" href="/app.html">Dashboard</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel form fade-in">
+      <h2>Upgrade Subscription</h2>
+      <label class="label">Select Plan</label>
+      <select id="planName">
+        <option value="Basic">Basic - 5 USD</option>
+        <option value="Standard">Standard - 10 USD</option>
+        <option value="Premium" selected>Premium - 15 USD</option>
+      </select>
+
+      <label class="label">Payment Method</label>
+      <select id="method">
+        <option value="mpesa">M-Pesa</option>
+        <option value="card">Card (Stripe)</option>
+        <option value="apple-pay">Apple Pay (Stripe)</option>
+        <option value="paypal">PayPal</option>
+      </select>
+
+      <div id="mpesaFields">
+        <label class="label">M-Pesa Phone</label>
+        <input class="input" id="mpesaPhone" type="text" placeholder="+2547XXXXXXXX" />
+      </div>
+
+      <div id="stripeFields" style="display:none; margin-top: 12px;">
+        <p class="status">Card/Apple Pay is processed via Stripe Payment Element.</p>
+        <div id="payment-element" class="panel" style="padding: 14px; border-radius: 12px;"></div>
+      </div>
+
+      <div id="paypalFields" style="display:none; margin-top: 12px;">
+        <label class="label">PayPal Order ID (after approval)</label>
+        <input class="input" id="paypalOrderId" type="text" placeholder="Paste PayPal Order ID" />
+      </div>
+
+      <button class="btn primary" id="payBtn" style="margin-top: 14px; width: 100%;">Continue Payment</button>
+      <div id="status" class="status"></div>
+    </section>
+  </main>
+
+  <script src="https://js.stripe.com/v3/"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

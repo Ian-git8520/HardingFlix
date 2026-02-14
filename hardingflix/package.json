@@ -1,0 +1,10 @@
+{
+  "name": "hardingflix",
+  "version": "1.0.0",
+  "description": "HardingFlix streaming platform demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

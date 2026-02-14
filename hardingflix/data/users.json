@@ -1,0 +1,47 @@
+[
+  {
+    "id": "e768411d-e812-42b3-a45e-e352e009ea90",
+    "name": "Ian Harding",
+    "email": "ianharding8520@gmail.com",
+    "passwordSalt": "a4877f0379004610b28e601703fcd57a",
+    "passwordHash": "05e499c29accd3636f8171b3934ecc5a837703840bb463ed7d99aa50b65e5a7725bbff2ec7c5475c3da753b59e4c5745405a48846027144cad120ebdf48c4161",
+    "plan": "Premium",
+    "createdAt": "2026-02-14T15:44:20.636Z"
+  },
+  {
+    "id": "85ef6912-5b54-4792-9879-776ae25e64d8",
+    "name": "Ian Harding",
+    "email": "ngorika2010@gmail.com",
+    "passwordSalt": "13551e6c60827763f41b1658b8cc1923",
+    "passwordHash": "58a43140b185a346679761eec1c7c5599879ffc6da74260e2e1c67da59be5daed24b0b5316f6f2fa572069bc6267d42a1fe8f57857e64a3d2af348a208c28c89",
+    "plan": "Free",
+    "createdAt": "2026-02-14T16:25:23.528Z"
+  },
+  {
+    "id": "a76f8381-1a7f-424e-abf7-c330539cb6b6",
+    "name": "Mbugua",
+    "email": "mbugua@gmail.com",
+    "passwordSalt": "7f4cbd6a9a7d177638200236d5cd81db",
+    "passwordHash": "dba83c49896fbb382f777fa781392d2505a3e94099590f378958d9ec29b8a54e7d9bd5ba0b41fa2aff17c6aaadc54430bab741ea2f5ddd15e38742e8bc941640",
+    "plan": "Premium",
+    "createdAt": "2026-02-14T16:29:24.688Z"
+  },
+  {
+    "id": "025cb5f3-a207-48d5-81da-eb53576e8d59",
+    "name": "Paul",
+    "email": "paul@gmail.com",
+    "passwordSalt": "66618ece4747d1a009f1bfa4f08cf139",
+    "passwordHash": "55fdb81228783e427e0523c4b7cc3981dd2460b49db28b581f387bc4c6121eab9a04edfbc5c22e69a5b2182fe2698e5a4c57303462f8b6d62d4343f932a84d9c",
+    "plan": "Free",
+    "createdAt": "2026-02-14T16:38:37.669Z"
+  },
+  {
+    "id": "9667452c-7b21-4e4c-bd75-e33f7f6807a1",
+    "name": "Test User",
+    "email": "user33461@hardingflix.test",
+    "passwordSalt": "6cb335c648dc400874f734e95307324d",
+    "passwordHash": "71379a719b2d333350be792bf4705f10734f4aeb54c12a64c290f95c097ae83186e6fb04c8080282d662ecd1e00da402dce7f8644f16cfd053024abdb0c0acc7",
+    "plan": "Basic",
+    "createdAt": "2026-02-14T16:53:28.352Z"
+  }
+]
